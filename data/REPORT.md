@@ -2,28 +2,26 @@
 
 | Status | Count |
 |---|---|
-| active | 11 |
-| done | 1 |
+| active | 8 |
+| done | 2 |
 | manual | 3 |
-| captcha | 17 |
-| untrusted | 5 |
+| captcha | 18 |
+| untrusted | 6 |
 | broken | 0 |
 | ended | 10 |
 | skipped | 66 |
 
-Total entries submitted: **1**
+Total entries submitted: **2**
 
 ## Car giveaways you're in
 
 - [Aaron’s Drive into Summer Sweepstakes – Win A Car!](https://www.aarons.com/winacar.html) (single, ends ?, 1 entries)
-- [Amazon Car Sweepstakes – Win a Car or $50K!](https://www.amazon.com) (single, ends ?, 0 entries)
 - [Ford Tailgate Sweepstakes 2026](https://www.cowboysfordtailgate.com) (single, ends ?, 0 entries)
 - [FIJI Summer Sweepstakes (Fijisummersweeps.com)](https://fijisummersweeps.com) (single, ends ?, 0 entries)
 - [Neighborhood Ford Store Sweepstakes – Win a Steelers Truck!](https://neighborhoodfordstore.com) (single, ends ?, 0 entries)
-- [Chin Mounts Sweepstakes  – Win a BMW Motorcycle or $20k](https://swee.ps/fhQcog_usBIOjL) (single, ends ?, 0 entries)
+- [Chin Mounts Sweepstakes  – Win a BMW Motorcycle or $20k](https://swee.ps/fhQcog_usBIOjL) (single, ends ?, 1 entries)
 - [Ground Speed Warriors Giveaway – Win a Ford F-150 or Cash!](https://sweepwidget.com/c/102050-24m5yo1v/tgb98a-102050) (single, ends ?, 0 entries)
 - [UFC Freedom 250 Fan Fest Truck Sweepstakes](https://www.ufc.com/ram) (daily, ends ?, 0 entries)
-- [Wheel of Fortune Secret Santa Holiday Giveaway 2026 (Winner)](https://www.wheeloffortune.com/) (daily, ends ?, 0 entries)
 - [Jeep Wrangler For Washingtons Giveaway](https://www.wranglerforwashingtons.com) (single, ends ?, 0 entries)
 
 ## Worth entering by hand (bot can't)
@@ -34,6 +32,7 @@ Total entries submitted: **1**
 - [EZGO RXV ELiTE Lithium Golf Cart Giveaway](https://revu.ps/FgK-DbDbZ) - car, captcha: CAPTCHA on page
 - [Toyota Gameday Giveaway (ToyotasGamedayGiveaways.com)](https://toyotasgamedaygiveaways.com) - car, captcha: CAPTCHA on page
 - [Westen Champlin Giveaway](https://westengw.com) - car, captcha: CAPTCHA appeared on submit
+- [Wheel of Fortune Secret Santa Holiday Giveaway 2026 (Winner)](https://www.wheeloffortune.com/) - car, captcha: CAPTCHA on page
 - [ETENWOLF Fall Road Trip Giveaway](https://wn.nr/4yGKnwF) - car, captcha: CAPTCHA on page
 - [Rapid Locking System Built for America Sweepstakes](https://wn.nr/pj2rUrq) - car, captcha: CAPTCHA on page
 - [Tire Agent Drift into the Holidays Giveaway](https://wn.nr/x9zvtq6) - car, captcha: CAPTCHA on page
@@ -48,3 +47,14 @@ Total entries submitted: **1**
 - [Pork Rind It’s Crunch Time Super Bowl / $10,000 Cash Sweepstakes](https://sweepwidget.com/c/103373-ivlg4p7f) - cash, captcha: CAPTCHA appeared on submit
 - [Kaivo Giveaway: Win a Share of up to $1,960](https://wn.nr/FbcqZN6) - cash, captcha: CAPTCHA on page
 - [Free $100 PayPal or Amazon Gift Card Giveaway](https://wn.nr/h47rdT8) - cash, captcha: CAPTCHA on page
+
+## Failing right now (bot will retry)
+
+- Ford Tailgate Sweepstakes 2026 | https://www.cowboysfordtailgate.com | 1x | form rejected: Fields marked with an asterisk (*) are mandatory and must be completed to procee
+- FIJI Summer Sweepstakes (Fijisummersweeps.com) | https://fijisummersweeps.com | 1x | page blank or blocked [Not Found]
+- GPTtheWorld $100 Christmas Giveaway | https://gpttheworld.com/?rpid=58&rpr=12276 | 1x | no entry form found [New Year Giveaway - GPT The World : Your] Home New Year Giveaway Dashboard Facebook-f Twitter Pinterest You can enter more than once
+- Hellmann’s Score Big For Playoffs Sweepstakes ($10,000 Cash Prizes) | https://www.hellmanns.com/us/en/score-big-for-playoffs.html | 1x | page blank or blocked [Access Denied]
+- Neighborhood Ford Store Sweepstakes – Win a Steelers Truck! | https://neighborhoodfordstore.com | 1x | page blank or blocked [Access Denied]
+- Ground Speed Warriors Giveaway – Win a Ford F-150 or Cash! | https://sweepwidget.com/c/102050-24m5yo1v/tgb98a-102050 | 1x | form rejected: Please enter your phone number *
+- UFC Freedom 250 Fan Fest Truck Sweepstakes | https://www.ufc.com/ram | 1x | no entry form found [UFC Freedom 250 RAM Truck Sweepstakes | ] Skip to main content Main navigation EVENTS RANKINGS ATHLETES NEWS CONNECT WATCH ZUFFA BOX
+- Jeep Wrangler For Washingtons Giveaway | https://www.wranglerforwashingtons.com | 1x | load error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.wranglerforwashingtons.com/
