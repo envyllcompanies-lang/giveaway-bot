@@ -1,0 +1,70 @@
+name: Giveaway entries
+
+on:
+  schedule:
+    - cron: "*/20 * * * *"   # every 20 minutes, around the clock
+  workflow_dispatch:
+    inputs:
+      step:
+        description: "find, enter or all"
+        default: "all"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sweeps
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Cache browser
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: pw-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      # Public repo: no screenshots (they would show your details). Your details stay in secrets.
+      - name: Find and enter
+        env:
+          SWEEPS_FIRST: ${{ secrets.SWEEPS_FIRST }}
+          SWEEPS_LAST: ${{ secrets.SWEEPS_LAST }}
+          SWEEPS_EMAIL: ${{ secrets.SWEEPS_EMAIL }}
+          SWEEPS_PHONE: ${{ secrets.SWEEPS_PHONE }}
+          SWEEPS_ADDRESS: ${{ secrets.SWEEPS_ADDRESS }}
+          SWEEPS_ADDRESS2: ${{ secrets.SWEEPS_ADDRESS2 }}
+          SWEEPS_CITY: ${{ secrets.SWEEPS_CITY }}
+          SWEEPS_STATE: ${{ secrets.SWEEPS_STATE }}
+          SWEEPS_ZIP: ${{ secrets.SWEEPS_ZIP }}
+          SWEEPS_DOB: ${{ secrets.SWEEPS_DOB }}
+          SWEEPS_GENDER: ${{ secrets.SWEEPS_GENDER }}
+          PYTHONUNBUFFERED: "1"
+        run: python -m sweeps ${{ github.event.inputs.step || 'all' }}
+
+      - name: Save progress
+        if: always()
+        run: |
+          git config user.name "sweeps-bot"
+          git config user.email "sweeps-bot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet && exit 0
+          git commit -m "Run $(date -u +'%F %H:%M')"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs && git push && break
+            sleep 5
+          done

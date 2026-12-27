@@ -1,0 +1,17 @@
+<html><body><a href="#">Official Rules</a> No purchase necessary.<h1>Win $5,000 Cash</h1>
+<form id="f" onsubmit="event.preventDefault(); if(!document.getElementById('rules').checked||document.getElementById('st').value!=='CO'||document.getElementById('mkt').checked){document.getElementById('err').innerText='Error: please check required fields';return;} this.style.display='none'; document.getElementById('ok').style.display='block'">
+<label for="fn">First Name*</label><input id="fn" name="first_name" required>
+<label for="ln">Last Name*</label><input id="ln" name="last_name" required>
+<label>Email*<input type="email" name="email" required></label>
+<label>Phone<input type="tel" name="phone"></label>
+<label>Street Address*<input name="address1" required></label>
+<label>City*<input name="city" required></label>
+<label>State*<select id="st" name="state" required><option value="">Select</option><option value="CA">California</option><option value="CO">Colorado</option></select></label>
+<label>Zip*<input name="zip" required></label>
+<label>Date of Birth*<input type="date" name="dob" required></label>
+<label><input type="checkbox" id="rules" name="rules"> I agree to the Official Rules</label>
+<label><input type="checkbox" id="mkt" name="optin"> Send me special offers and newsletter</label>
+<button type="submit">Enter Now</button><div id="err"></div></form>
+<div id="ok" style="display:none">Thanks for entering! Good luck.</div>
+<footer><form><input type="email" placeholder="Newsletter email"><button>Subscribe</button></form></footer>
+</body></html>

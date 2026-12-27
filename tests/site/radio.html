@@ -1,0 +1,5 @@
+<html><body><a href="#">Official Rules</a><p>Win $25,000 cash</p><form id="f" onsubmit="event.preventDefault(); if(!document.querySelector('[name=customer]:checked')||!document.getElementById('hear').value){document.getElementById('e').innerText='Error: required';return;} this.remove(); document.body.insertAdjacentHTML('beforeend','<p>Thanks for entering!</p>')">
+<input type="email" name="email" placeholder="Email" required>
+<label>How did you hear about us?*<select id="hear" name="hear" required><option value="">Please select</option><option value="tv">TV</option><option value="web">Web</option></select></label>
+<p>Are you a current customer?*</p><label><input type="radio" name="customer" value="y" required> Yes</label><label><input type="radio" name="customer" value="n" required> No</label>
+<button>Enter</button><div id="e"></div></form></body></html>
