@@ -1,4 +1,6 @@
-# Giveaway bot report (2026-12-27)
+# Giveaway bot report (2026-12-28)
+
+**Warning: no new giveaways found since 2026-12-26. The search may be stuck; check the [finder] skipped line in the run log.**
 
 | Status | Count |
 |---|---|
