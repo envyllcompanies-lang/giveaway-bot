@@ -30,7 +30,7 @@ threading.Thread(target=srv.serve_forever, daemon=True).start()
 EXPECT = {
     "simple": "entered", "reveal": "entered", "iframe": "entered", "multistep": "entered",
     "captcha": "captcha", "upload": "manual", "essay": "manual", "ended": "ended", "reject": "failed",
-    "norules": "untrusted", "unsafe": "untrusted", "creator": "entered", "cookie": "entered", "agegate": "entered", "lazy": "entered", "silent": "entered", "radio": "entered", "widget": "entered",
+    "norules": "untrusted", "unsafe": "untrusted", "creator": "entered", "cookie": "entered", "agegate": "entered", "lazy": "entered", "silent": "entered", "radio": "entered", "widget": "entered", "progressive": "entered",
 }
 state = {"sweeps": {}, "seen_listings": {}}
 for name in EXPECT:

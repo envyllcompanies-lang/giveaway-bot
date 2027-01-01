@@ -32,7 +32,19 @@
       "name": "sweetiessweeps-all",
       "type": "rss",
       "url": "https://sweetiessweeps.com/feed",
-      "pages": 2
+      "pages": 5
+    },
+    {
+      "name": "online-sweepstakes-daily",
+      "type": "rss",
+      "url": "https://online-sweepstakes.com/daily-entry-sweepstakes/feed/",
+      "pages": 3
+    },
+    {
+      "name": "online-sweepstakes-new",
+      "type": "rss",
+      "url": "https://online-sweepstakes.com/feed/",
+      "pages": 3
     }
   ],
   "prize_keywords": {

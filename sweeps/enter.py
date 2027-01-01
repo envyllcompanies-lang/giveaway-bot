@@ -307,8 +307,21 @@ def fill_group(fr, fields, p):
                 if f["required"]:
                     return f"no value for required {key}"
                 continue
+            if key == "phone":
+                # match the format the field shows (e.g. 201-555-0123 or (201) 555-0123)
+                d = p["phone_digits"]
+                ph = f["ph"]
+                if re.search(r"\d{3}-\d{3}-\d{4}", ph):
+                    val = f"{d[:3]}-{d[3:6]}-{d[6:]}"
+                elif re.search(r"\(\d{3}\)", ph):
+                    val = f"({d[:3]}) {d[3:6]}-{d[6:]}"
             loc.fill("", timeout=4000)
             loc.type(val, delay=random.randint(25, 70), timeout=8000)
+            try:
+                if not loc.input_value(timeout=2000).strip():
+                    loc.fill(val, timeout=4000)  # some widgets swallow typed keys
+            except PWTimeout:
+                pass
         except PWTimeout:
             if f["required"]:
                 return f"couldn't fill {key}"
@@ -467,6 +480,7 @@ def enter_one(page, sweep, p, cfg):
         return "entered", "already entered today"
 
     opens = 0
+    refilled = False
     amoe_tried = False
     submitted = False
     blocked = re.compile(r"access denied|forbidden|request (was )?blocked|unusual traffic|not available in your (region|country)", re.I)
@@ -551,6 +565,11 @@ def enter_one(page, sweep, p, cfg):
             return "entered", "confirmation shown"
         # still the same form with an error showing -> failed
         again = best_group(scan(page), need_email=False)
+        if again and again[2] and page.url == before and not refilled:
+            empty = [f for f in again[2] if f["key"] not in (None, "checkbox", "radio") and not f["value"]]
+            if empty:
+                refilled = True
+                continue  # new or emptied fields showed up: fill them and submit again
         if again and again[2] and {f["key"] for f in again[2]} == {f["key"] for f in fields} and page.url == before:
             err = re.search(r"[^\n]*(required|invalid|error|please (enter|select|check)|not eligible|must be)[^\n]*", after, re.I)
             return "failed", f"form rejected: {err.group(0)[:80] if err else 'no confirmation'}"
