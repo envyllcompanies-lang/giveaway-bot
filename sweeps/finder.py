@@ -90,7 +90,8 @@ def classify(text, cfg):
     if any(_hit(kw, t) for kw in pk["car"]) and not not_vehicle:
         return "car", None
     if any(_hit(kw, t) for kw in pk["cash"]):
-        not_cash = any(kw in t for kw in cfg.get("not_cash_keywords", []))
+        # a $ amount next to wheels, parts, trips etc. is a prize value, not cash
+        not_cash = any(kw in t for kw in cfg.get("not_cash_keywords", [])) or not_vehicle
         real_cash = re.search(r"\bcash\b|\bpaypal\b|\bvenmo\b|cash app|\bcheck for\b", t)
         if real_cash or not not_cash:
             return "cash", None
