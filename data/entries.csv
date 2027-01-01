@@ -154,3 +154,18 @@ time,result,prize,title,frequency,end_date,entry_url,detail
 2026-12-27 10:33,failed,car,Jeep Wrangler For Washingtons Giveaway,single,,https://www.wranglerforwashingtons.com,load error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.wranglerforwashingtons.com/
 2027-01-01 12:13,failed,cash,PowerNation x The Wheel Group Win New Wheels Sweepstakes,single,2027-01-12,https://www.cloudflare.com?utm_source=challenge&utm_campaign=m,"form gone, no confirmation"
 2027-01-01 12:13,untrusted,cash,Chime Holiday Sweepstakes 2026,single,,https://swee.ps/VYZAWF_UQvDoHa,no official rules on page
+2027-01-01 15:19,failed,cash,"Hellmann’s Score Big For Playoffs Sweepstakes ($10,000 Cash Prizes)",single,2027-03-07,https://www.hellmanns.com/us/en/score-big-for-playoffs.html,page blank or blocked [Access Denied]
+2027-01-01 15:19,failed,cash,Comfort Zone Pets Black Friday Giveaway (4 Winners),single,,https://www.comfortzonestore.com/pages/giveaway,no entry form found [404 Not Found – Comfort Zone Pets] SKIP TO CONTENT FREE SHIPPING ON ORDERS $51+ COMFORT ZONE PETS HOME CATS DOGS WINTER MUST-
+2027-01-01 15:20,failed,cash,GPTtheWorld $100 Christmas Giveaway,daily,,https://gpttheworld.com/?rpid=58&rpr=12276,no entry form found [New Year Giveaway - GPT The World : Your] Home New Year Giveaway Dashboard Facebook-f Twitter Pinterest You can enter more than once
+2027-01-01 15:21,entered,cash,Keurig Green Mountain Holiday Coffee-mergency Sweepstakes (15 Winners),single,,https://www.keurig.com/hub/lifestyle/keurig-holiday-coffee-mergency-kits,confirmation shown
+2027-01-01 15:21,entered,cash,Tribesigns Thanksgiving Dining Table Giveaway (3 Winners),single,,https://tribesigns.com/customer_authentication/redirect?locale=en&region_country=US,form accepted (no confirmation text)
+2027-01-01 15:22,untrusted,cash,Comfiroom Home Theater Recliner Giveaway,daily,,https://wn.nr/PErXjph,no official rules on page
+2027-01-01 15:22,untrusted,cash,Green Man Gaming Holiday Sale 2026 Giveaway,daily,,https://wn.nr/UX3Km7m,no official rules on page
+2027-01-01 15:23,failed,car,Ford Tailgate Sweepstakes 2026,single,,https://www.cowboysfordtailgate.com,form rejected: Fields marked with an asterisk (*) are mandatory and must be completed to procee
+2027-01-01 15:23,ended,car,X-PRO Roadster 250 Motorcycle Giveaway,daily,,https://deadlyfacts.com?rpid=29&rpr=4595,sponsor says it has ended
+2027-01-01 15:24,failed,car,FIJI Summer Sweepstakes (Fijisummersweeps.com),single,,https://fijisummersweeps.com,page blank or blocked [Not Found]
+2027-01-01 15:24,failed,car,Neighborhood Ford Store Sweepstakes – Win a Steelers Truck!,single,,https://neighborhoodfordstore.com,page blank or blocked [Access Denied]
+2027-01-01 15:24,failed,car,Ground Speed Warriors Giveaway – Win a Ford F-150 or Cash!,single,,https://sweepwidget.com/c/102050-24m5yo1v/tgb98a-102050,form rejected: Please enter your phone number *
+2027-01-01 15:25,failed,car,UFC Freedom 250 Fan Fest Truck Sweepstakes,daily,,https://www.ufc.com/ram,no entry form found [UFC Freedom 250 RAM Truck Sweepstakes | ] Skip to main content Main navigation EVENTS RANKINGS ATHLETES NEWS CONNECT WATCH ZUFFA BOX
+2027-01-01 15:26,untrusted,car,JFS Portable Car Battery Jump Starter Giveaway,daily,,https://wn.nr/852RCGF,no official rules on page
+2027-01-01 15:26,failed,car,Jeep Wrangler For Washingtons Giveaway,single,,https://www.wranglerforwashingtons.com,load error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.wranglerforwashingtons.com/
