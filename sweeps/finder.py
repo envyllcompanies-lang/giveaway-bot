@@ -127,6 +127,36 @@ def reclassify(state, cfg, log=print):
         log(f"[finder] dropped {n} giveaways that don't fit the rules")
 
 
+_PW = {}
+
+
+def browser_html(url):
+    """Load a listing page in a real (headless) browser, for pages whose links only appear after scripts run."""
+    import os
+    from playwright.sync_api import sync_playwright
+    if "page" not in _PW:
+        _PW["pw"] = sync_playwright().start()
+        _PW["browser"] = _PW["pw"].chromium.launch(headless=True, executable_path=os.environ.get("CHROME_PATH") or None)
+        _PW["page"] = _PW["browser"].new_page()
+    page = _PW["page"]
+    page.goto(url, timeout=30000, wait_until="domcontentloaded")
+    try:
+        page.wait_for_load_state("networkidle", timeout=8000)
+    except Exception:  # noqa: BLE001
+        pass
+    return page.content(), page.title()
+
+
+def close_browser():
+    try:
+        if "browser" in _PW:
+            _PW["browser"].close()
+            _PW["pw"].stop()
+    except Exception:  # noqa: BLE001
+        pass
+    _PW.clear()
+
+
 def fetch(url, timeout=25):
     r = SESSION.get(url, timeout=timeout)
     r.raise_for_status()
@@ -183,13 +213,19 @@ def find_entry_url(html, base_url):
         if re.search(r"rules|terms|privacy|policy", text + href, re.I):
             score -= 20
         candidates.append((score, href))
-    if not candidates:
-        return None
     def bare_bad(u):
         pu = urllib.parse.urlparse(u)
         host = pu.netloc.lower().removeprefix("www.")
         return host in BARE_HOME_BAD and pu.path.strip("/") == ""
     candidates = [c for c in candidates if not bare_bad(c[1])]
+    if not candidates or max(c[0] for c in candidates) < 10:
+        # the content block guess may be wrong (sidebars, related posts): look for an explicit enter link anywhere
+        for a in soup.find_all("a", href=True):
+            href = urllib.parse.urljoin(base_url, a["href"].strip())
+            host = urllib.parse.urlparse(href).netloc.lower()
+            if href.startswith("http") and host != own_host and not any(bad in href.lower() for bad in NOT_ENTRY_HOSTS) \
+                    and ENTER_TEXT.search(a.get_text(" ", strip=True)):
+                candidates.append((10, href))
     if not candidates:
         return None
     candidates.sort(key=lambda c: -c[0])
@@ -265,6 +301,15 @@ def run(cfg, log=print):
                     except Exception as e:  # noqa: BLE001
                         log(f"[finder] listing fetch failed {key}: {e}")
                 if not entry:
+                    # plain fetch found nothing: load the listing in the real browser and look again
+                    try:
+                        html, title = browser_html(key)
+                        entry = find_entry_url(html, key)
+                        if not entry:
+                            log(f"[finder] no entry link on listing [{title[:50]}] {key}")
+                    except Exception as e:  # noqa: BLE001
+                        log(f"[finder] browser load failed {key}: {str(e)[:80]}")
+                if not entry:
                     stats["no entry link"] = stats.get("no entry link", 0) + 1
                     state["seen_listings"].pop(key, None)  # try again next run
                     continue
@@ -293,6 +338,7 @@ def run(cfg, log=print):
                 }
                 added += 1
                 log(f"[finder] + {prize:4} {it['title'][:70]}")
+    close_browser()
     if added:
         state["last_new_find"] = today()
     state.setdefault("last_new_find", today())
