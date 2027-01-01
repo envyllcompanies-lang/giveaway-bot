@@ -1,14 +1,12 @@
 # Giveaway bot report (2027-01-01)
 
-**Warning: no new giveaways found since 2026-12-26. The search may be stuck; check the [finder] skipped line in the run log.**
-
 | Status | Count |
 |---|---|
-| active | 0 |
+| active | 1 |
 | done | 2 |
 | manual | 3 |
 | captcha | 18 |
-| untrusted | 6 |
+| untrusted | 7 |
 | broken | 8 |
 | ended | 10 |
 | skipped | 66 |
@@ -46,6 +44,7 @@ Total entries submitted: **2**
 
 ## Failing right now (bot will retry)
 
+- PowerNation x The Wheel Group Win New Wheels Sweepstakes | https://www.cloudflare.com?utm_source=challenge&utm_campaign=m | 1x | form gone, no confirmation
 - Ford Tailgate Sweepstakes 2026 | https://www.cowboysfordtailgate.com | 3x | form rejected: Fields marked with an asterisk (*) are mandatory and must be completed to procee
 - FIJI Summer Sweepstakes (Fijisummersweeps.com) | https://fijisummersweeps.com | 3x | page blank or blocked [Not Found]
 - GPTtheWorld $100 Christmas Giveaway | https://gpttheworld.com/?rpid=58&rpr=12276 | 3x | no entry form found [New Year Giveaway - GPT The World : Your] Home New Year Giveaway Dashboard Facebook-f Twitter Pinterest You can enter more than once

@@ -152,3 +152,5 @@ time,result,prize,title,frequency,end_date,entry_url,detail
 2026-12-27 10:33,failed,car,Ground Speed Warriors Giveaway – Win a Ford F-150 or Cash!,single,,https://sweepwidget.com/c/102050-24m5yo1v/tgb98a-102050,form rejected: Please enter your phone number *
 2026-12-27 10:33,failed,car,UFC Freedom 250 Fan Fest Truck Sweepstakes,daily,,https://www.ufc.com/ram,no entry form found [UFC Freedom 250 RAM Truck Sweepstakes | ] Skip to main content Main navigation EVENTS RANKINGS ATHLETES NEWS CONNECT WATCH ZUFFA BOX
 2026-12-27 10:33,failed,car,Jeep Wrangler For Washingtons Giveaway,single,,https://www.wranglerforwashingtons.com,load error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.wranglerforwashingtons.com/
+2027-01-01 12:13,failed,cash,PowerNation x The Wheel Group Win New Wheels Sweepstakes,single,2027-01-12,https://www.cloudflare.com?utm_source=challenge&utm_campaign=m,"form gone, no confirmation"
+2027-01-01 12:13,untrusted,cash,Chime Holiday Sweepstakes 2026,single,,https://swee.ps/VYZAWF_UQvDoHa,no official rules on page
