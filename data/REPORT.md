@@ -2,7 +2,7 @@
 
 | Status | Count |
 |---|---|
-| active | 0 |
+| active | 2 |
 | done | 4 |
 | manual | 3 |
 | captcha | 18 |
@@ -47,6 +47,9 @@ Total entries submitted: **4**
 - FIJI Summer Sweepstakes (Fijisummersweeps.com) | https://fijisummersweeps.com | 3x | page blank or blocked [Not Found]
 - GPTtheWorld $100 Christmas Giveaway | https://gpttheworld.com/?rpid=58&rpr=12276 | 3x | no entry form found [New Year Giveaway - GPT The World : Your] Home New Year Giveaway Dashboard Facebook-f Twitter Pinterest You can enter more than once
 - Hellmann’s Score Big For Playoffs Sweepstakes ($10,000 Cash Prizes) | https://www.hellmanns.com/us/en/score-big-for-playoffs.html | 3x | page blank or blocked [Access Denied]
+- HGTV Dream Big Weekly Giveaway (HGTV.com/DreamBig) | https://hgtv.com/dreambig | 1x | form gone, no confirmation
+- HGTV Dream BIG Giveaway (Weekly $1,000 Cash Winners) | https://www.hgtv.com/sweepstakes/hgtv-dream-home/2027/vote/dream-big-weekly | 1x | crash: Locator.fill: Error: strict mode violation: locator("[data-sw=\"f0\"]") resolved to 2 elements:
+    
 - Neighborhood Ford Store Sweepstakes – Win a Steelers Truck! | https://neighborhoodfordstore.com | 3x | page blank or blocked [Access Denied]
 - Ground Speed Warriors Giveaway – Win a Ford F-150 or Cash! | https://sweepwidget.com/c/102050-24m5yo1v/tgb98a-102050 | 3x | form rejected: Please enter your phone number *
 - UFC Freedom 250 Fan Fest Truck Sweepstakes | https://www.ufc.com/ram | 3x | no entry form found [UFC Freedom 250 RAM Truck Sweepstakes | ] Skip to main content Main navigation EVENTS RANKINGS ATHLETES NEWS CONNECT WATCH ZUFFA BOX

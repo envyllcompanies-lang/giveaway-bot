@@ -185,3 +185,6 @@ time,result,prize,title,frequency,end_date,entry_url,detail
 2027-01-02 02:49,failed,car,Ground Speed Warriors Giveaway – Win a Ford F-150 or Cash!,single,,https://sweepwidget.com/c/102050-24m5yo1v/tgb98a-102050,form rejected: Please enter your phone number *
 2027-01-02 02:49,failed,car,UFC Freedom 250 Fan Fest Truck Sweepstakes,daily,,https://www.ufc.com/ram,no entry form found [UFC Freedom 250 RAM Truck Sweepstakes | ] Skip to main content Main navigation EVENTS RANKINGS ATHLETES NEWS CONNECT WATCH ZUFFA BOX
 2027-01-02 02:49,failed,car,Jeep Wrangler For Washingtons Giveaway,single,,https://www.wranglerforwashingtons.com,load error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.wranglerforwashingtons.com/
+2027-01-02 09:44,failed,cash,HGTV Dream Big Weekly Giveaway (HGTV.com/DreamBig),daily,,https://hgtv.com/dreambig,"form gone, no confirmation"
+2027-01-02 09:45,failed,cash,"HGTV Dream BIG Giveaway (Weekly $1,000 Cash Winners)",daily,,https://www.hgtv.com/sweepstakes/hgtv-dream-home/2027/vote/dream-big-weekly,"crash: Locator.fill: Error: strict mode violation: locator(""[data-sw=\""f0\""]"") resolved to 2 elements:
+    "
