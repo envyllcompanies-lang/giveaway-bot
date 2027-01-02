@@ -2,14 +2,14 @@
 
 | Status | Count |
 |---|---|
-| active | 9 |
+| active | 8 |
 | done | 4 |
 | manual | 3 |
 | captcha | 18 |
 | untrusted | 10 |
 | broken | 0 |
 | ended | 11 |
-| skipped | 67 |
+| skipped | 68 |
 
 Total entries submitted: **4**
 
@@ -50,12 +50,11 @@ Total entries submitted: **4**
 
 ## Failing right now (bot will retry)
 
-- Comfort Zone Pets Black Friday Giveaway (4 Winners) | https://www.comfortzonestore.com/pages/giveaway | 1x | no entry form found [404 Not Found – Comfort Zone Pets] SKIP TO CONTENT FREE SHIPPING ON ORDERS $51+ COMFORT ZONE PETS HOME CATS DOGS WINTER MUST-
-- Ford Tailgate Sweepstakes 2026 | https://www.cowboysfordtailgate.com | 1x | form rejected: Fields marked with an asterisk (*) are mandatory and must be completed to procee
-- FIJI Summer Sweepstakes (Fijisummersweeps.com) | https://fijisummersweeps.com | 1x | page blank or blocked [Not Found]
-- GPTtheWorld $100 Christmas Giveaway | https://gpttheworld.com/?rpid=58&rpr=12276 | 1x | no entry form found [New Year Giveaway - GPT The World : Your] Home New Year Giveaway Dashboard Facebook-f Twitter Pinterest You can enter more than once
-- Hellmann’s Score Big For Playoffs Sweepstakes ($10,000 Cash Prizes) | https://www.hellmanns.com/us/en/score-big-for-playoffs.html | 1x | page blank or blocked [Access Denied]
-- Neighborhood Ford Store Sweepstakes – Win a Steelers Truck! | https://neighborhoodfordstore.com | 1x | page blank or blocked [Access Denied]
-- Ground Speed Warriors Giveaway – Win a Ford F-150 or Cash! | https://sweepwidget.com/c/102050-24m5yo1v/tgb98a-102050 | 1x | form rejected: Please enter your phone number *
-- UFC Freedom 250 Fan Fest Truck Sweepstakes | https://www.ufc.com/ram | 1x | no entry form found [UFC Freedom 250 RAM Truck Sweepstakes | ] Skip to main content Main navigation EVENTS RANKINGS ATHLETES NEWS CONNECT WATCH ZUFFA BOX
-- Jeep Wrangler For Washingtons Giveaway | https://www.wranglerforwashingtons.com | 1x | load error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.wranglerforwashingtons.com/
+- Ford Tailgate Sweepstakes 2026 | https://www.cowboysfordtailgate.com | 2x | form rejected: Fields marked with an asterisk (*) are mandatory and must be completed to procee
+- FIJI Summer Sweepstakes (Fijisummersweeps.com) | https://fijisummersweeps.com | 2x | page blank or blocked [Not Found]
+- GPTtheWorld $100 Christmas Giveaway | https://gpttheworld.com/?rpid=58&rpr=12276 | 2x | no entry form found [New Year Giveaway - GPT The World : Your] Home New Year Giveaway Dashboard Facebook-f Twitter Pinterest You can enter more than once
+- Hellmann’s Score Big For Playoffs Sweepstakes ($10,000 Cash Prizes) | https://www.hellmanns.com/us/en/score-big-for-playoffs.html | 2x | page blank or blocked [Access Denied]
+- Neighborhood Ford Store Sweepstakes – Win a Steelers Truck! | https://neighborhoodfordstore.com | 2x | no entry form found [Buy a New Ford From Your Portland, Seatt] Find local incentives Enter your ZIP code so we can find incentives and dealers near you. 
+- Ground Speed Warriors Giveaway – Win a Ford F-150 or Cash! | https://sweepwidget.com/c/102050-24m5yo1v/tgb98a-102050 | 2x | form rejected: Please enter your phone number *
+- UFC Freedom 250 Fan Fest Truck Sweepstakes | https://www.ufc.com/ram | 2x | no entry form found [UFC Freedom 250 RAM Truck Sweepstakes | ] Skip to main content Main navigation EVENTS RANKINGS ATHLETES NEWS CONNECT WATCH ZUFFA BOX
+- Jeep Wrangler For Washingtons Giveaway | https://www.wranglerforwashingtons.com | 2x | load error: Page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.wranglerforwashingtons.com/
